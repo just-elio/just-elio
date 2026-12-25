@@ -26,8 +26,8 @@ I'm a developer building software and tools. **AETHER** is my first public proje
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-light.svg">
-    <img alt="Elio's contribution snake animation" src="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/refs/heads/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/refs/heads/output/snake-light.svg">
+    <img alt="Elio's contribution snake animation" src="https://raw.githubusercontent.com/just-elio/just-elio/refs/heads/output/snake-light.svg">
   </picture>
 </p>
