@@ -61,11 +61,12 @@
     <mask id="wmMask" maskUnits="userSpaceOnUse" x="36" y="14" width="476" height="232" style="mask-type:alpha">
       <use xlink:href="#wordmark"/>
     </mask>
-    <linearGradient id="wmGlint" gradientUnits="userSpaceOnUse" x1="-58" y1="16" x2="2" y2="42">
+    <linearGradient id="wmGlint" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="82" y2="30">
       <stop stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.66" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;560 0;560 0" keyTimes="0;0.42;1" dur="5.8s" repeatCount="indefinite"/>
     </linearGradient>
     <clipPath id="cardType1"><rect x="882" y="84" width="0" height="20"><animate attributeName="width" values="0;0;78;78" keyTimes="0;0.04;0.12;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
     <clipPath id="cardType2"><rect x="882" y="101" width="0" height="20"><animate attributeName="width" values="0;0;86;86" keyTimes="0;0.12;0.18;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
@@ -93,7 +94,12 @@
   </g>
 
   <use xlink:href="#wordmark"/>
-  <rect x="20" y="6" width="510" height="240" fill="url(#wmGlint)" mask="url(#wmMask)"/>
+  <g mask="url(#wmMask)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-120 0;575 0" dur="4.8s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="82" height="260" fill="url(#wmGlint)"/>
+    </g>
+  </g>
 
   <g font-family="'Cascadia Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace">
     <text x="532" y="62" font-size="14" letter-spacing="2.2" fill="#d9f84a" stroke="#07103a" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke">~/just-elio</text>
