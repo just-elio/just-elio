@@ -6,6 +6,10 @@
 
 I'm a developer building software and tools. **AETHER** is my first public project; more will follow as I build and ship.
 
+<p align="center">
+  <img src="./ascii-terminal.svg" alt="Animated ASCII terminal art spelling ELIO with a typed developer readout" width="100%">
+</p>
+
 ## First public project: AETHER
 
 **[AETHER](https://github.com/just-elio/AETHER)** is an offline-first ASCII wallpaper engine for Windows — a native Rust engine (Direct2D / DirectWrite) with a Tauri 2 + Svelte control panel.
