@@ -61,7 +61,7 @@
     <mask id="wmMask" maskUnits="userSpaceOnUse" x="36" y="14" width="476" height="232" style="mask-type:alpha">
       <use xlink:href="#wordmark"/>
     </mask>
-    <linearGradient id="wmGlint" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="82" y2="30">
+    <linearGradient id="wmGlint" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="82" y2="0" gradientTransform="rotate(18)">
       <stop stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="0.34" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.95"/>
@@ -96,8 +96,8 @@
   <use xlink:href="#wordmark"/>
   <g mask="url(#wmMask)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="-120 0;575 0" dur="4.8s" repeatCount="indefinite"/>
-      <rect x="0" y="0" width="82" height="260" fill="url(#wmGlint)"/>
+      <animateTransform attributeName="transform" type="translate" values="-120 0;600 0" dur="4.8s" repeatCount="indefinite"/>
+      <rect x="-100" y="0" width="220" height="260" fill="url(#wmGlint)"/>
     </g>
   </g>
 
