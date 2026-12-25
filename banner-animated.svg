@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
   <title id="title">Elio — animated acid-chrome developer banner</title>
-  <desc id="desc">Animated acid-chrome banner with the lowercase Elio wordmark in liquid mirror chrome, an acid-lime developer tagline, a neon orbit and a typing terminal card, with AETHER as first public project.</desc>
+  <desc id="desc">Animated acid-chrome banner with the lowercase Elio wordmark in liquid mirror chrome, an acid-lime developer tagline, a neon orbit and a typing terminal card.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0717c8"/>
@@ -102,12 +102,11 @@
   </g>
 
   <g font-family="'Cascadia Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace">
-    <text x="532" y="62" font-size="14" letter-spacing="2.2" fill="#d9f84a" stroke="#07103a" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke">~/just-elio</text>
+    <text x="532" y="78" font-size="14" letter-spacing="2.2" fill="#d9f84a" stroke="#07103a" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke">~/just-elio</text>
     <g font-family="'Segoe UI Black', 'Arial Black', Arial, sans-serif" font-weight="900" font-style="italic" font-size="30" letter-spacing="-0.2" stroke="#0a1044" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
-      <text x="530" y="130" fill="#d5f844">Developer · building<animate attributeName="fill" values="#d5f844;#e7ff72;#d5f844" keyTimes="0;0.5;1" dur="5.2s" begin="-0.4s" repeatCount="indefinite"/></text>
-      <text x="530" y="169" fill="#d5f844">software and tools<animate attributeName="fill" values="#d5f844;#e7ff72;#d5f844" keyTimes="0;0.5;1" dur="5.2s" begin="-0.4s" repeatCount="indefinite"/></text>
+      <text x="530" y="146" fill="#d5f844">Developer · building<animate attributeName="fill" values="#d5f844;#e7ff72;#d5f844" keyTimes="0;0.5;1" dur="5.2s" begin="-0.4s" repeatCount="indefinite"/></text>
+      <text x="530" y="185" fill="#d5f844">software and tools<animate attributeName="fill" values="#d5f844;#e7ff72;#d5f844" keyTimes="0;0.5;1" dur="5.2s" begin="-0.4s" repeatCount="indefinite"/></text>
     </g>
-    <text x="532" y="211" font-size="13" letter-spacing="1.9" fill="#d9f84a">FIRST PUBLIC PROJECT  /  AETHER</text>
 
     <g fill="#d9f84a">
       <path d="M0 -11 C1.4 -4 4 -1.4 11 0 C4 1.4 1.4 4 0 11 C-1.4 4 -4 1.4 -11 0 C-4 -1.4 -1.4 -4 0 -11 Z" transform="translate(518 36) scale(0.66)"><animate attributeName="opacity" values="1;0.25;1" keyTimes="0;0.5;1" dur="3.6s" begin="-0.4s" repeatCount="indefinite"/></path>
