@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc" xml:space="preserve">
+  <title id="title">Elio — animated ASCII terminal</title>
+  <desc id="desc">An animated acid-chrome ASCII terminal card with the name ELIO in block letters, drifting ASCII code, and a typed readout of whoami, projects and next.txt for a developer building software and tools.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0717c8"/>
+      <stop offset="0.52" stop-color="#122dff"/>
+      <stop offset="1" stop-color="#081dcc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.14" cy="0.24" r="0.78">
+      <stop offset="0" stop-color="#6f8cff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6f8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="elioShine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.2" stop-color="#e7f0ff"/>
+      <stop offset="0.38" stop-color="#9fb4ff"/>
+      <stop offset="0.48" stop-color="#ffd1ea"/>
+      <stop offset="0.58" stop-color="#ffffff"/>
+      <stop offset="0.74" stop-color="#d9f84a"/>
+      <stop offset="0.88" stop-color="#f4f8ff"/>
+      <stop offset="1" stop-color="#b9ccf2"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-280 0;280 0;-280 0" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9f84a"/>
+      <stop offset="0.55" stop-color="#ff5aa6"/>
+      <stop offset="1" stop-color="#d9f84a"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8fb7ff" fill-opacity="0.28"/>
+    </pattern>
+    <pattern id="dotsLime" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#d9f84a" fill-opacity="0.7"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#06104a" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="338" rx="19"/>
+    </clipPath>
+    <clipPath id="type1"><rect x="752" y="86" width="0" height="24"><animate attributeName="width" values="0;0;90;90" keyTimes="0;0.04;0.12;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type2"><rect x="752" y="114" width="0" height="24"><animate attributeName="width" values="0;0;52;52" keyTimes="0;0.12;0.18;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type3"><rect x="752" y="146" width="0" height="24"><animate attributeName="width" values="0;0;170;170" keyTimes="0;0.24;0.36;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type4"><rect x="752" y="174" width="0" height="24"><animate attributeName="width" values="0;0;84;84" keyTimes="0;0.36;0.42;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type5"><rect x="752" y="206" width="0" height="24"><animate attributeName="width" values="0;0;160;160" keyTimes="0;0.5;0.62;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type6"><rect x="752" y="234" width="0" height="24"><animate attributeName="width" values="0;0;132;132" keyTimes="0;0.62;0.7;1" dur="13s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="338" rx="19" fill="url(#bg)" stroke="#06104a" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="1200" height="340" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#dots)"/>
+    <path d="M0 0 H250 L0 220 Z" fill="url(#dotsLime)" opacity="0.45"/>
+    <path d="M1200 340 H980 L1200 140 Z" fill="url(#dotsLime)" opacity="0.35"/>
+
+    <ellipse cx="300" cy="188" rx="310" ry="60" transform="rotate(-8 300 188)" fill="none" stroke="#ff5aa6" stroke-width="10" stroke-opacity="0.62"/>
+    <ellipse cx="300" cy="188" rx="342" ry="76" transform="rotate(-8 300 188)" fill="none" stroke="#ff5aa6" stroke-width="2" stroke-opacity="0.3"/>
+
+    <g font-family="'Cascadia Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" fill="#d9f84a" fill-opacity="0.11" aria-hidden="true">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -150;0 340" dur="23s" repeatCount="indefinite" begin="-3s"/>
+        <text x="22" y="0"><tspan x="22" dy="0">0x7F</tspan><tspan x="22" dy="22">::</tspan><tspan x="22" dy="22">ASCII</tspan><tspan x="22" dy="22">01</tspan><tspan x="22" dy="22">#</tspan><tspan x="22" dy="22">0x2A</tspan><tspan x="22" dy="22">::</tspan><tspan x="22" dy="22">/</tspan></text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -150;0 340" dur="29s" repeatCount="indefinite" begin="-11s"/>
+        <text x="230" y="0"><tspan x="230" dy="0">//</tspan><tspan x="230" dy="22">CODE</tspan><tspan x="230" dy="22">0101</tspan><tspan x="230" dy="22">::</tspan><tspan x="230" dy="22">SHIP</tspan><tspan x="230" dy="22">0x09</tspan><tspan x="230" dy="22">#</tspan></text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -150;0 340" dur="19s" repeatCount="indefinite" begin="-7s"/>
+        <text x="500" y="0"><tspan x="500" dy="0">0x3C</tspan><tspan x="500" dy="22">01</tspan><tspan x="500" dy="22">::</tspan><tspan x="500" dy="22">RUST</tspan><tspan x="500" dy="22">#</tspan><tspan x="500" dy="22">0xFF</tspan><tspan x="500" dy="22">//</tspan><tspan x="500" dy="22">0x7F</tspan></text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -150;0 340" dur="26s" repeatCount="indefinite" begin="-14s"/>
+        <text x="704" y="0"><tspan x="704" dy="0">::</tspan><tspan x="704" dy="22">010</tspan><tspan x="704" dy="22">#</tspan><tspan x="704" dy="22">0x1B</tspan><tspan x="704" dy="22">AETHER</tspan><tspan x="704" dy="22">//</tspan><tspan x="704" dy="22">0x2A</tspan></text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -150;0 340" dur="25s" repeatCount="indefinite" begin="-6s"/>
+        <text x="1180" y="0" text-anchor="end"><tspan x="1180" dy="0">0x0F</tspan><tspan x="1180" dy="22">::</tspan><tspan x="1180" dy="22">#</tspan><tspan x="1180" dy="22">01</tspan><tspan x="1180" dy="22">SVELTE</tspan><tspan x="1180" dy="22">0x7F</tspan><tspan x="1180" dy="22">::</tspan></text>
+      </g>
+    </g>
+
+    <rect x="0" y="0" width="1200" height="340" fill="url(#scan)"/>
+    <rect x="1" y="1" width="1198" height="5" fill="url(#topline)"/>
+
+    <g font-family="'Cascadia Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace">
+      <circle cx="30" cy="27" r="4.5" fill="#ff5aa6" fill-opacity="0.9"/>
+      <circle cx="46" cy="27" r="4.5" fill="#d9f84a" fill-opacity="0.9"/>
+      <circle cx="62" cy="27" r="4.5" fill="#7df9c1" fill-opacity="0.9"/>
+      <text x="84" y="32" font-size="12" fill="#dbe4ff">~/just-elio/ascii-terminal</text>
+      <circle cx="1128" cy="27" r="3.5" fill="#d9f84a">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1140" y="32" font-size="11" letter-spacing="1.6" fill="#d9f84a">LIVE</text>
+      <line x1="1" y1="44" x2="1199" y2="44" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="726" y1="62" x2="726" y2="306" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+
+      <text x="48" y="72" font-size="12" letter-spacing="2.2" fill="#d9f84a">// ASCII TERMINAL</text>
+
+      <g font-size="34" font-weight="400" fill="url(#elioShine)">
+        <text x="48" y="122">███████&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;&#160;█████&#160;</text>
+        <text x="48" y="160">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;██</text>
+        <text x="48" y="198">█████&#160;&#160;&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;██</text>
+        <text x="48" y="236">██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;&#160;&#160;&#160;&#160;&#160;██&#160;&#160;██&#160;&#160;&#160;██</text>
+        <text x="48" y="274">███████&#160;&#160;███████&#160;&#160;██&#160;&#160;&#160;█████&#160;</text>
+      </g>
+      <text x="48" y="312" font-size="13" letter-spacing="1.6" fill="#dbe4ff">DEVELOPER  /  BUILDING SOFTWARE AND TOOLS</text>
+
+      <rect x="742" y="56" width="432" height="256" rx="16" fill="#06104a" fill-opacity="0.62" stroke="#ff5aa6" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="758" y="76" font-size="12" letter-spacing="2.2" fill="#ff8fc8">// LIVE TERMINAL</text>
+      <g font-size="15">
+        <text x="758" y="104" fill="#d9f84a" clip-path="url(#type1)">$ whoami</text>
+        <text x="758" y="132" fill="#f3f7ff" clip-path="url(#type2)">elio</text>
+        <text x="758" y="164" fill="#d9f84a" clip-path="url(#type3)">$ ls ~/projects</text>
+        <text x="758" y="192" fill="#ff8fc8" clip-path="url(#type4)">AETHER/</text>
+        <text x="758" y="224" fill="#d9f84a" clip-path="url(#type5)">$ cat next.txt</text>
+        <text x="758" y="252" fill="#f3f7ff" clip-path="url(#type6)">more to come</text>
+        <text x="758" y="296" fill="#d9f84a">$</text>
+        <rect x="774" y="282" width="10" height="17" fill="#d9f84a" fill-opacity="0.95">
+          <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <rect x="1" y="0" width="1198" height="2" fill="#d9f84a" fill-opacity="0.12">
+      <animate attributeName="y" values="0;338" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
