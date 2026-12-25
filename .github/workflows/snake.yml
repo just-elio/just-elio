@@ -25,6 +25,21 @@ jobs:
           outputs: |
             dist/snake-light.svg?color_snake=#ff5aa6&color_dots=#e4ebff,#b8c9ff,#6f8cff,#1b3bd8,#d9f84a
             dist/snake-dark.svg?color_snake=#ff5aa6&color_dots=#141d52,#1f36a8,#3157ff,#9fb4ff,#d9f84a
+      - name: Remove contribution stack bar
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          pattern = re.compile(r'<rect class="u u[^"]*"[^>]*/>')
+          for name in ("snake-light.svg", "snake-dark.svg"):
+              path = Path("dist") / name
+              text = path.read_text(encoding="utf-8")
+              updated = pattern.sub("", text)
+              if 'class="u ' in updated:
+                  raise SystemExit(f"stack rect remains in {name}")
+              path.write_text(updated, encoding="utf-8")
+          PY
       - name: Publish snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
         with:
