@@ -1,45 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
   <title id="title">Elio — developer building software and tools</title>
-  <desc id="desc">Terminal-styled banner reading Elio (GitHub username just-elio), a developer building software and tools, with AETHER v0.1.0 as first public project.</desc>
+  <desc id="desc">Acid-chrome banner reading Elio (GitHub username just-elio), a developer building software and tools, with AETHER v0.1.0 as first public project.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071019"/>
-      <stop offset="1" stop-color="#0b1a22"/>
+      <stop offset="0" stop-color="#0717c8"/>
+      <stop offset="0.52" stop-color="#122dff"/>
+      <stop offset="1" stop-color="#081dcc"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.18" cy="0.25" r="0.75">
-      <stop offset="0" stop-color="#1f6f5c" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#1f6f5c" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.16" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#6f8cff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6f8cff" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#7df9c1" stroke-opacity="0.055" stroke-width="1"/>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8fb7ff" fill-opacity="0.3"/>
     </pattern>
+    <pattern id="dotsLime" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#d9f84a" fill-opacity="0.72"/>
+    </pattern>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9f84a"/>
+      <stop offset="0.55" stop-color="#ff5aa6"/>
+      <stop offset="1" stop-color="#d9f84a"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.18" stop-color="#e7f0ff"/>
+      <stop offset="0.4" stop-color="#93a9d6"/>
+      <stop offset="0.48" stop-color="#ffffff"/>
+      <stop offset="0.56" stop-color="#c9dcff"/>
+      <stop offset="0.72" stop-color="#ffd1ea"/>
+      <stop offset="0.84" stop-color="#f4f8ff"/>
+      <stop offset="1" stop-color="#b9ccf2"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5aa6" stop-opacity="0.55"/>
+      <stop offset="0.38" stop-color="#ff5aa6" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#c6ff4a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9fc0ff" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#f6ffb0"/>
+      <stop offset="0.45" stop-color="#d9f84a"/>
+      <stop offset="1" stop-color="#8fbf1f"/>
+    </radialGradient>
     <clipPath id="frame">
       <rect x="1" y="1" width="1198" height="258" rx="19"/>
     </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="258" rx="19" fill="url(#bg)" stroke="#1d3a41" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="258" rx="19" fill="url(#bg)" stroke="#06104a" stroke-width="2"/>
   <g clip-path="url(#frame)">
     <rect x="0" y="0" width="1200" height="260" fill="url(#glow)"/>
-    <rect x="0" y="0" width="1200" height="260" fill="url(#grid)"/>
-    <rect x="0" y="0" width="1200" height="6" fill="#7df9c1" fill-opacity="0.7"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#dots)"/>
+    <path d="M0 0 H270 L0 230 Z" fill="url(#dotsLime)" opacity="0.55"/>
+    <path d="M1200 260 H930 L1200 30 Z" fill="url(#dotsLime)" opacity="0.45"/>
+    <ellipse cx="300" cy="104" rx="318" ry="40" transform="rotate(-6 300 104)" fill="none" stroke="#ff5aa6" stroke-width="12" stroke-opacity="0.85"/>
+    <ellipse cx="300" cy="104" rx="350" ry="54" transform="rotate(-6 300 104)" fill="none" stroke="#ff5aa6" stroke-width="2" stroke-opacity="0.35"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#topline)"/>
   </g>
 
-  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace">
-    <text x="64" y="54" font-size="14" letter-spacing="2" fill="#7df9c1">~/just-elio</text>
-    <text x="64" y="130" font-size="74" font-weight="700" fill="#f3f7f4">Elio</text>
-    <rect x="250" y="88" width="19" height="44" rx="2" fill="#7df9c1" fill-opacity="0.85"/>
-    <text x="64" y="176" font-size="22" fill="#c3d2d6">Developer · building software and tools</text>
-    <text x="64" y="216" font-size="15" letter-spacing="2.4" fill="#7df9c1">FIRST PUBLIC PROJECT  /  AETHER</text>
+  <g font-family="'Cascadia Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace">
+    <text x="64" y="48" font-size="14" letter-spacing="2" fill="#d9f84a">~/just-elio</text>
+    <text x="64" y="148" font-size="96" font-weight="800" letter-spacing="-2" fill="#06104a" stroke="#06104a" stroke-width="14" stroke-linejoin="round" opacity="0.95">Elio</text>
+    <text x="64" y="148" font-size="96" font-weight="800" letter-spacing="-2" fill="url(#chrome)">Elio</text>
+    <text x="64" y="148" font-size="96" font-weight="800" letter-spacing="-2" fill="url(#tint)" opacity="0.6">Elio</text>
+    <text x="64" y="192" font-size="21" fill="#eef3ff">Developer · building software and tools</text>
+    <text x="64" y="228" font-size="14" letter-spacing="2.4" fill="#d9f84a">FIRST PUBLIC PROJECT  /  AETHER</text>
 
-    <g id="terminal">
-      <rect x="866" y="40" width="276" height="180" rx="14" fill="#061018" stroke="#1d3a41" stroke-width="1.5"/>
-      <circle cx="888" cy="60" r="4" fill="#f07178" fill-opacity="0.8"/>
-      <circle cx="902" cy="60" r="4" fill="#f6c177" fill-opacity="0.8"/>
-      <circle cx="916" cy="60" r="4" fill="#7df9c1" fill-opacity="0.8"/>
-      <text x="1122" y="64" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#5f7b80">~/projects</text>
-      <line x1="866" y1="74" x2="1142" y2="74" stroke="#173039" stroke-width="1"/>
-      <text x="888" y="97" font-size="13" fill="#9ff7d0"><tspan x="888" dy="0">$ whoami</tspan><tspan x="888" dy="17" fill="#c3d2d6">just-elio</tspan><tspan x="888" dy="17" fill="#9ff7d0">$ ls ~/projects</tspan><tspan x="888" dy="17" fill="#c3d2d6">AETHER  v0.1.0</tspan><tspan x="888" dy="17" fill="#9ff7d0">$ cat next.txt</tspan><tspan x="888" dy="17" fill="#c3d2d6">more to come</tspan><tspan x="888" dy="17" fill="#7df9c1">$ _</tspan></text>
+    <g fill="#d9f84a">
+      <path d="M0 -11 C1.4 -4 4 -1.4 11 0 C4 1.4 1.4 4 0 11 C-1.4 4 -4 1.4 -11 0 C-4 -1.4 -1.4 -4 0 -11 Z" transform="translate(48 78) scale(0.9)"/>
+      <path d="M0 -11 C1.4 -4 4 -1.4 11 0 C4 1.4 1.4 4 0 11 C-1.4 4 -4 1.4 -11 0 C-4 -1.4 -1.4 -4 0 -11 Z" transform="translate(596 74) scale(0.65)" fill="#ff5aa6"/>
+      <path d="M0 -11 C1.4 -4 4 -1.4 11 0 C4 1.4 1.4 4 0 11 C-1.4 4 -4 1.4 -11 0 C-4 -1.4 -1.4 -4 0 -11 Z" transform="translate(820 196) scale(0.75)" fill="#ff5aa6"/>
+      <path d="M0 -11 C1.4 -4 4 -1.4 11 0 C4 1.4 1.4 4 0 11 C-1.4 4 -4 1.4 -11 0 C-4 -1.4 -1.4 -4 0 -11 Z" transform="translate(842 58) scale(0.6)"/>
     </g>
+    <circle cx="806" cy="78" r="22" fill="url(#orb)" stroke="#06104a" stroke-width="3"/>
+    <circle cx="799" cy="70" r="6" fill="#ffffff" fill-opacity="0.55"/>
+
+    <rect x="866" y="40" width="276" height="180" rx="16" fill="#06104a" fill-opacity="0.9" stroke="#ff5aa6" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="888" cy="60" r="4" fill="#ff5aa6" fill-opacity="0.9"/>
+    <circle cx="902" cy="60" r="4" fill="#d9f84a" fill-opacity="0.9"/>
+    <circle cx="916" cy="60" r="4" fill="#7df9c1" fill-opacity="0.9"/>
+    <text x="1122" y="64" text-anchor="end" font-size="11" letter-spacing="1.4" fill="#9fb4ff">~/projects</text>
+    <line x1="866" y1="74" x2="1142" y2="74" stroke="#ff5aa6" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="888" y="99" font-size="13" fill="#d9f84a"><tspan x="888" dy="0">$ whoami</tspan><tspan x="888" dy="17" fill="#f3f7ff">just-elio</tspan><tspan x="888" dy="17" fill="#d9f84a">$ ls ~/projects</tspan><tspan x="888" dy="17" fill="#f3f7ff">AETHER  v0.1.0</tspan><tspan x="888" dy="17" fill="#d9f84a">$ cat next.txt</tspan><tspan x="888" dy="17" fill="#dbe4ff">more to come</tspan><tspan x="888" dy="17" fill="#ff8fc8">$ _</tspan></text>
   </g>
 </svg>
