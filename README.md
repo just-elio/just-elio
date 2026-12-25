@@ -19,3 +19,11 @@ I'm a developer building software and tools. **AETHER** is my first public proje
 **v0.1.0 preview:** [Download](https://github.com/just-elio/AETHER/releases/tag/v0.1.0) · [Source](https://github.com/just-elio/AETHER) · [Architecture](https://github.com/just-elio/AETHER/blob/main/docs/ARCHITECTURE.md) · [Feedback](https://github.com/just-elio/AETHER/issues)
 
 > v0.1.0 is an unsigned Windows x64 preview; the project is under active development.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-light.svg">
+    <img alt="Elio's contribution snake animation" src="https://raw.githubusercontent.com/just-elio/just-elio/output/snake-light.svg">
+  </picture>
+</p>
