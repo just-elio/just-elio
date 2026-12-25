@@ -1,14 +1,10 @@
 <p align="center">
-  <img src="./banner.svg" alt="Elio — developer building software and tools; first public project AETHER" width="100%">
+  <img src="./banner-animated.svg" alt="Animated Elio banner — chrome wordmark, lime developer tagline and typing terminal" width="100%">
 </p>
 
 ### Hi, I'm Elio
 
 I'm a developer building software and tools. **AETHER** is my first public project; more will follow as I build and ship.
-
-<p align="center">
-  <img src="./ascii-terminal.svg" alt="Animated ASCII terminal art spelling ELIO with a typed developer readout" width="100%">
-</p>
 
 ## First public project: AETHER
 
